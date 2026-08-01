@@ -1,0 +1,8 @@
+﻿id,6308002
+apiKey,sk-ws-H.EIMYMMH.Klp7.MEQCIDBeoiqwn1o6x0p0e5YqPmWGarknOxRdqFd3xK_iOZ4bAiAnHJfZp6zuffqdoe6cX9-_grWZk3b6q71loX9dTeEyeA
+apiHost,llm-3o349d2c0gp3eiml.cn-beijing.maas.aliyuncs.com
+openAiCompatible,https://llm-3o349d2c0gp3eiml.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+dashScope,https://llm-3o349d2c0gp3eiml.cn-beijing.maas.aliyuncs.com/api/v1
+description,Hebo
+workspaceName,默认业务空间
+workspaceId,llm-3o349d2c0gp3eiml
